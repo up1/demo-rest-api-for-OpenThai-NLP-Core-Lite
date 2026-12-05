@@ -1,0 +1,10 @@
+services:
+  openthai-nlp:
+    build: .
+    image: openthai2-nlp-core-lite:latest
+    container_name: openthai-nlp
+    ports:
+      - "8000:8000"
+    environment:
+      NLP_THREADS: "2"
+    restart: unless-stopped

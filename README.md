@@ -1,4 +1,4 @@
-# OpenThai2.0 NLP Core Lite – Docker
+# OpenThai2.0 NLP Core Lite with Docker
 
 HTTP API (FastAPI) around [iapp/OpenThai2.0-NLP-Core-Lite](https://huggingface.co/iapp/OpenThai2.0-NLP-Core-Lite),
 a CPU-only Thai NLP model (ONNX int8, ~31 MB): word/sentence splitting, POS, dependency parsing, NER.
@@ -6,7 +6,7 @@ a CPU-only Thai NLP model (ONNX int8, ~31 MB): word/sentence splitting, POS, dep
 ## 1. Structure
 
 ```
-ml-thau-tokenizer/
+ml-thai-tokenizer/
 ├── Dockerfile          # python:3.11-slim, installs deps, runs uvicorn on :8000
 ├── docker-compose.yml  # builds the image, maps port 8000, sets NLP_THREADS
 ├── app.py              # FastAPI wrapper (endpoints below)

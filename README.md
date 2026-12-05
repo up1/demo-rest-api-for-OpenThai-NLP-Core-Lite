@@ -28,9 +28,7 @@ Endpoints
 
 Interactive documentation: http://localhost:8000/docs
 
-## 2. Steps to run
-
-Requires Docker with Compose.
+## 2. Steps to run with Docker
 
 ```bash
 # 1. Build and start

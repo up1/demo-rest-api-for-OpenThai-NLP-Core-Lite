@@ -48,6 +48,10 @@ curl -X POST localhost:8000/sentences \
   -H 'content-type: application/json' \
   -d '{"text":"นักเรียนอ่านหนังสือในห้องสมุด"}'
 
+curl -X POST localhost:8000/analyze  \
+  -H 'content-type: application/json'  \
+  -d '{"text":"นักเรียนอ่านหนังสือในห้องสมุด"}' \
+
 # 4. View logs / stop
 docker compose logs -f
 docker compose down

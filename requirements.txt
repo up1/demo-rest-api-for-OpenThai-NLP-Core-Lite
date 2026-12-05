@@ -1,0 +1,3 @@
+iapp-ai[nlp]
+fastapi
+uvicorn[standard]
